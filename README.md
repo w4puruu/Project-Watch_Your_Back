@@ -12,7 +12,7 @@
 
 ## 2. 시스템 구성
 
-![시스템 구성도](docs/proj2_Hardware_setup.jpg)
+![시스템 구성도](./docs/proj2_Hardware_setup.jpg)
 
 | 부품 | 역할 |
 |---|---|
