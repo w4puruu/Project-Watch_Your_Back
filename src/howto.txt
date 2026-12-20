@@ -1,0 +1,15 @@
+1. 빌드
+make
+dtc -@ -I dts -O dtb -o rear_sensor.dtbo rear_sensor-overlay.dts
+
+2. 실행 방법
+2-1. 모터 idle위치가 안잡혀있는 경우
+./apptest S
+SW1버튼으로 상향, SW2버튼으로 하향, 동시에 눌러 IDLE설정
+
+2-2. 모터 idle이 이미 설정되어있는 경우
+./apptest
+주행중(파란LED) - 갑자기 (8cm이상 변화) 가까워질때 경고
+주차중(초록LED) - 거리에 따라 15,10,5cm 이하일때 부저와 LED 경고
+
+3. SW2로 주차 완료(종료)
